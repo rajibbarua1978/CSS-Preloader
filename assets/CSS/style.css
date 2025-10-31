@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+section{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.preloader{
+    width: 400px;
+    height: 400px;
+    border-top: 30px solid darkgoldenrod;
+    border-right: 30px solid transparent;
+    border-radius: 50%;
+    animation-name: loading;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+
+@keyframes loading {
+    0%{
+    transform: rotate(0deg);
+    }
+
+    100%{
+     transform: rotate(360deg);
+    }
+}
